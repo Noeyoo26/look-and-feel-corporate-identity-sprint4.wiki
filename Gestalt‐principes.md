@@ -1,5 +1,3 @@
-# Gestalt-principes
-
 In de groepsopdracht ben ik aan de slag gegaan met **Law of Proximity**. Daar heb ik eerst schetsen op papier voor gemaakt om te testen hoe witruimte bepaalt wat bij elkaar hoort. Daarna heb ik die kennis — samen met *Common Region* en *Similarity* meegenomen naar mijn eigen ontwerp in Figma.
 
 ## Groepsopdracht: Law of Proximity (schetsen)
